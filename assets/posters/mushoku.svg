@@ -1,0 +1,16 @@
+[Reading 12 lines from start (total: 12 lines, 0 remaining)]
+
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#14532d"/><stop offset="1" stop-color="#0e7490"/></linearGradient><radialGradient id="r"><stop stop-color="#bbf7d0" stop-opacity=".45"/><stop offset="1" stop-color="#bbf7d0" stop-opacity="0"/></radialGradient></defs>
+<rect width="400" height="600" fill="url(#g)"/>
+<circle cx="300" cy="185" r="190" fill="url(#r)"/>
+<path d="M-30 370 Q110 200 230 350 T450 250" fill="none" stroke="#bbf7d0" stroke-opacity=".22" stroke-width="32"/>
+<path d="M-40 420 Q120 250 260 405 T450 305" fill="none" stroke="#bbf7d0" stroke-opacity=".16" stroke-width="12"/>
+<rect x="26" y="28" width="348" height="544" rx="12" fill="none" stroke="#bbf7d0" stroke-opacity=".42" stroke-width="2"/>
+<text x="36" y="72" fill="#bbf7d0" font-family="Arial,sans-serif" font-size="16" letter-spacing="4">NOVAFLIX • CATÁLOGO</text>
+<path d="M36 390 L364 390" stroke="#bbf7d0" stroke-opacity=".6"/>
+<text x="36" y="450" fill="#bbf7d0" font-family="Arial,sans-serif" font-size="38" font-weight="800">Mushoku Tensei:</text><text x="36" y="504" fill="#bbf7d0" font-family="Arial,sans-serif" font-size="38" font-weight="800">Jobless</text><text x="36" y="558" fill="#bbf7d0" font-family="Arial,sans-serif" font-size="38" font-weight="800">Reincarnation</text>
+<text x="36" y="548" fill="#bbf7d0" fill-opacity=".8" font-family="Arial,sans-serif" font-size="14" letter-spacing="3">FILMES • SÉRIES • ANIMES</text>
+</svg>
+
+[executed on device: DESKTOP-I50RQFB (9023eb08-02d0-45ac-835a-3c5d0150d14a)]
