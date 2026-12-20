@@ -1,5 +1,3 @@
-[Reading 345 lines from start (total: 345 lines, 0 remaining)]
-
 (() => {
   'use strict';
 
@@ -346,4 +344,3 @@
   syncDetails();
 })();
 
-[executed on device: DESKTOP-I50RQFB (9023eb08-02d0-45ac-835a-3c5d0150d14a)]
