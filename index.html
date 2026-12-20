@@ -1,0 +1,108 @@
+[Reading 104 lines from start (total: 104 lines, 0 remaining)]
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111012">
+  <meta name="description" content="Explore filmes, séries e animes no catálogo NOVAFLIX, com Vingadores: Doomsday em destaque.">
+<title>NOVAFLIX — Filmes, séries e animes</title>
+  <link rel="stylesheet" href="assets/site.css?v=20261220f">
+  <script src="assets/catalog.js?v=20261220f" defer></script>
+  <script src="assets/site.js?v=20261220f" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#catalogArea">Ir para o catálogo</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="icon-play" viewBox="0 0 24 24"><path d="M8 4.5v15l12-7.5z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="icon-list" viewBox="0 0 24 24"><path d="M6 4h12v16l-6-4-6 4z"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.5"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="icon-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-8h.01"/></symbol>
+    <symbol id="icon-grid" viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24"><path d="M12 5h7v7m0-7-9 9m6 0v5H5V8h5"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-full" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+    <symbol id="icon-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  </svg>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="NOVAFLIX — Início">
+      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M5 19V5h3l8 9V5h3v14h-3L8 10v9z"/></svg></span>
+      NOVA<span>FLIX</span>
+    </a>
+    <nav class="nav" aria-label="Navegação principal">
+      <button class="active" data-filter="Todos" aria-pressed="true">Início</button>
+      <button data-filter="Filme">Filmes</button>
+      <button data-filter="Série">Séries</button>
+      <button data-filter="Anime">Animes</button>
+    </nav>
+    <div class="toolbar">
+      <form class="search-wrap" id="searchForm" role="search">
+        <svg class="icon" aria-hidden="true"><use href="#icon-search"></use></svg>
+        <input id="search" type="search" placeholder="Buscar título…" aria-label="Buscar por título" autocomplete="off">
+      </form>
+      <button class="list-button" id="myListBtn" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-list"></use></svg><span>Minha lista</span></button>
+    </div>
+  </header>
+
+  <section class="hero" id="inicio">
+    <img class="hero-art" id="heroArt" src="assets/doomsday-960.webp" srcset="assets/doomsday-640.webp 640w, assets/doomsday-960.webp 960w, assets/doomsday-1300.webp 1300w" sizes="(max-width: 640px) 100vw, 80vw" width="1300" height="730" alt="" fetchpriority="high">
+    <div class="hero-copy">
+      <div class="eyebrow feature-label"><span></span> Em destaque na NOVAFLIX</div>
+      <h1><span>Vingadores:</span> Doomsday</h1>
+      <div class="hero-meta"><span>2026</span><span>Filme</span><span>Ficção científica</span></div>
+      <p>Heróis de três universos entram em rota de colisão quando o Doutor Destino ameaça o multiverso.</p>
+      <div class="hero-actions">
+        <button class="primary" id="heroPlay"><svg class="icon" aria-hidden="true"><use href="#icon-play"></use></svg>Assistir agora</button>
+        <button class="secondary" id="heroFeatured"><svg class="icon" aria-hidden="true"><use href="#icon-info"></use></svg>Mais detalhes</button>
+      </div>
+    </div>
+    <a class="hero-explore" href="#catalogArea"><svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg> Explorar catálogo</a>
+  </section>
+
+  <main class="main" id="catalogArea">
+    <div class="section-head">
+      <div><div class="eyebrow catalog-label"><svg class="icon" aria-hidden="true"><use href="#icon-grid"></use></svg> Biblioteca NOVAFLIX</div><h2 id="sectionTitle">Explore o catálogo</h2><p id="sectionSubtitle">Filmes, séries e animes para sua próxima maratona.</p></div>
+      <span class="result-count" id="resultCount" role="status"></span>
+    </div>
+    <div class="filter-bar">
+      <div class="filters" role="group" aria-label="Filtrar catálogo por categoria">
+        <button class="filter active" data-category="Todos">Tudo</button>
+        <button class="filter" data-category="Filme">Filmes</button>
+        <button class="filter" data-category="Série">Séries</button>
+        <button class="filter" data-category="Anime">Animes</button>
+      </div>
+      <label class="select-label" for="genreSelect">Gênero <select id="genreSelect"><option value="">Todos os gêneros</option></select></label>
+    </div>
+    <section class="catalog" id="catalog" aria-labelledby="sectionTitle"></section>
+    <noscript>Ative o JavaScript para explorar o catálogo e abrir o player.</noscript>
+  </main>
+
+  <footer><div><strong>NOVA<span>FLIX</span></strong><span>Filmes, séries e animes</span></div></footer>
+
+  <dialog id="details" aria-labelledby="detailTitle">
+    <div id="detailContent"></div>
+  </dialog>
+  <dialog id="playerDialog" class="player-dialog" aria-labelledby="playerTitle">
+    <div class="player-top">
+      <div><div class="eyebrow">NOVAFLIX / Reprodução</div><h2 id="playerTitle"></h2></div>
+      <div class="player-actions">
+        <button class="icon-button" id="fullscreen" aria-label="Tela cheia" title="Tela cheia" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#icon-full"></use></svg></button>
+        <button class="icon-button" id="closePlayer" aria-label="Fechar player" title="Fechar player" autofocus><svg class="icon" aria-hidden="true"><use href="#icon-close"></use></svg></button>
+      </div>
+    </div>
+    <div class="player-frame-wrap" id="playerFrameWrap"></div>
+    <div class="player-status" id="playerStatus" role="status" hidden></div>
+    <div class="player-foot">
+      
+      <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&amp;t=0s" target="_blank" rel="noopener noreferrer">Abrir vídeo no YouTube <svg class="icon" aria-hidden="true"><use href="#icon-external"></use></svg></a>
+    </div>
+  </dialog>
+
+</body>
+</html>
+
+
+[executed on device: DESKTOP-I50RQFB (9023eb08-02d0-45ac-835a-3c5d0150d14a)]
